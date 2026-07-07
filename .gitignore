@@ -1,0 +1,6 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# private brainstorming / internal docs (not for the public repo)
+*.pdf
