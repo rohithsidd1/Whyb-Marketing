@@ -54,9 +54,10 @@
 
   /* brand bar */
   .brandbar{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;
-    padding:14px clamp(18px,4vw,36px);pointer-events:none;border-bottom:2.5px solid transparent;
-    transition:background .3s ease,border-color .3s ease,padding .25s ease,box-shadow .3s ease}
-  .brandbar.scrolled{background:var(--black);border-bottom-color:var(--acid);padding-top:11px;padding-bottom:11px;box-shadow:0 8px 24px -12px rgba(0,0,0,.9)}
+    padding:12px clamp(18px,4vw,36px);pointer-events:none;border-bottom:2.5px solid transparent;
+    opacity:0;transform:translateY(-100%);
+    transition:opacity .35s ease,transform .35s ease,background .3s ease,border-color .3s ease,box-shadow .3s ease}
+  .brandbar.scrolled{opacity:1;transform:translateY(0);background:var(--black);border-bottom-color:var(--acid);box-shadow:0 8px 24px -12px rgba(0,0,0,.9)}
   .brandbar .logo{font-family:var(--f-display);font-size:1.7rem;color:var(--acid);line-height:1}
   .brandbar .tagm{font-family:var(--f-body);font-weight:800;font-size:.64rem;letter-spacing:.14em;color:var(--acid);text-transform:uppercase;opacity:.75}
 
